@@ -120,6 +120,7 @@ box-shadow:0 3px 10px rgba(0,0,0,0.3);
 </header>
 
 <div class="hero" id="home">
+<!-- ✅ เหลือแค่ภาพพื้นหลังอย่างเดียว -->
 </div>
 
 <section id="service">
@@ -220,35 +221,31 @@ box-shadow:0 3px 10px rgba(0,0,0,0.3);
 <h2 class="section-title lang-content lang-th active">จองรถ</h2>
 <h2 class="section-title lang-content lang-en">Make a Booking</h2>
 
-<form action="https://formsubmit.co/df001045fa008649ff24b064159a1eac" method="POST">
-  <input type="hidden" name="_subject" value="คำขอจองรถใหม่ - Let's Travel">
-  <input type="hidden" name="_captcha" value="false">
-  <input type="hidden" name="_template" value="table">
-
-<input type="text" name="ชื่อ-นามสกุล" placeholder="👤 ชื่อ - นามสกุล / Full Name" required>
-<input type="tel" name="เบอร์โทรศัพท์" placeholder="📞 เบอร์โทรศัพท์ / Phone Number" required>
-<select name="ประเภทรถ" required>
+<form>
+<input type="text" placeholder="👤 ชื่อ - นามสกุล / Full Name" required>
+<input type="tel" placeholder="📞 เบอร์โทรศัพท์ / Phone Number" required>
+<select required>
 <option value="" class="lang-content lang-th active">เลือกประเภทรถ</option>
 <option value="" class="lang-content lang-en">Select Vehicle Type</option>
-<option class="lang-content lang-th active" value="รถเก๋ง 4 ที่นั่ง">รถเก๋ง 4 ที่นั่ง</option>
-<option class="lang-content lang-en" value="Sedan, 4 seats">Sedan, 4 seats</option>
-<option class="lang-content lang-th active" value="SUV 5-6 ที่นั่ง">SUV 5-6 ที่นั่ง</option>
-<option class="lang-content lang-en" value="SUV, 5-6 seats">SUV, 5-6 seats</option>
-<option class="lang-content lang-th active" value="รถตู้ VIP 9 ที่นั่ง">รถตู้ VIP 9 ที่นั่ง</option>
-<option class="lang-content lang-en" value="VIP Van, 9 seats">VIP Van, 9 seats</option>
+<option class="lang-content lang-th active">รถเก๋ง 4 ที่นั่ง</option>
+<option class="lang-content lang-en">Sedan, 4 seats</option>
+<option class="lang-content lang-th active">SUV 5-6 ที่นั่ง</option>
+<option class="lang-content lang-en">SUV, 5-6 seats</option>
+<option class="lang-content lang-th active">รถตู้ VIP 9 ที่นั่ง</option>
+<option class="lang-content lang-en">VIP Van, 9 seats</option>
 </select>
-<input type="text" name="จุดรับ" placeholder="📍 จุดรับ / Pickup Location" required>
-<input type="text" name="จุดปลายทาง" placeholder="📍 จุดปลายทาง / Destination" required>
+<input type="text" placeholder="📍 จุดรับ / Pickup Location" required>
+<input type="text" placeholder="📍 จุดปลายทาง / Destination" required>
 
 <label class="lang-content lang-th active" style="color:#333;display:inline-block;margin-top:8px;">📅 วันที่เดินทาง</label>
 <label class="lang-content lang-en" style="color:#333;display:inline-block;margin-top:8px;">📅 Travel Date</label>
-<input type="date" name="วันที่เดินทาง" required>
+<input type="date" required>
 
 <label class="lang-content lang-th active" style="color:#333;display:inline-block;margin-top:8px;">⏰ เวลารับรถ</label>
 <label class="lang-content lang-en" style="color:#333;display:inline-block;margin-top:8px;">⏰ Pickup Time</label>
-<input type="time" name="เวลารับรถ" required>
+<input type="time" required>
 
-<textarea name="รายละเอียดเพิ่มเติม" rows="4" placeholder="รายละเอียดเพิ่มเติม: จำนวนคน กระเป๋า เที่ยวย่อย ฯลฯ / Additional details: passengers, luggage, stops"></textarea>
+<textarea rows="4" placeholder="รายละเอียดเพิ่มเติม: จำนวนคน กระเป๋า เที่ยวย่อย ฯลฯ / Additional details: passengers, luggage, stops"></textarea>
 <input type="submit" value="✅ ส่งคำขอจอง / Submit Booking" style="background-color:#064e3b;color:white;font-weight:bold;cursor:pointer;border:none;margin-top:10px;">
 </form>
 </section>
