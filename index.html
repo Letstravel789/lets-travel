@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="th" id="html-lang">
+<head> 
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Let's travel | Private Car Rental with Driver Thailand</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Sarabun',sans-serif;}
+body{background-color:#0f4529;color:#ffffff;font-size:15px;}
+header{background:linear-gradient(135deg,#064e3b,#022c22);color:white;padding:15px 8%;position:relative;}
+nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;}
+.logo{font-size:20px;font-weight:bold;}
+.menu{display:flex;align-items:center;flex-wrap:wrap;gap:10px;}
+.menu a{color:white;text-decoration:none;margin-left:12px;font-size:13px;}
+.lang-selector{
+background:rgba(255,255,255,0.2);
+border:none;
+color:white;
+padding:5px 10px;
+border-radius:6px;
+cursor:pointer;
+font-size:13px;
+margin-left:12px;
+}
+.hero{
+background: linear-gradient(rgba(6, 78, 59, 0.65), rgba(6, 78, 59, 0.65)), url('https://i.ibb.co/9mjKThJL/1796218303638.jpg');
+background-size:cover;
+background-position:center center;
+background-repeat:no-repeat;
+height:75vh;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:0 8%;
+color:white;
+text-align:center;
+}
+section{padding:40px 8%;}
+.section-title{text-align:center;font-size:22px;margin-bottom:25px;color:#86efac;}
+.services,.cars,.review{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:15px;}
+.cars{max-width:900px;margin:0 auto;}
+.card{background:#e8f5e9;padding:20px;border-radius:12px;border:2px solid #10b981;box-shadow:0 2px 8px #00000020;color:#064e3b;}
+.card h3{margin:6px 0;color:#064e3b;font-size:16px;}
+.price-tag{
+background-color:#fef3c7;
+color:#d97706;
+font-weight:bold;
+padding:5px;
+border-radius:5px;
+text-align:center;
+margin:6px 0;
+font-size:14px;
+}
+.promo-tag{
+background-color:#38bdf8;
+color:#0c4a6e;
+font-weight:bold;
+padding:4px;
+border-radius:5px;
+text-align:center;
+margin:4px 0;
+font-size:13px;
+}
+.card p{font-size:14px;line-height:1.7;margin:6px 0;}
+.star{color:#f59e0b;font-size:18px;}
+form{max-width:600px;margin:0 auto;background:white;padding:25px;border-radius:12px;box-shadow:0 3px 10px #00000025;color:#333;}
+input,select,textarea{width:100%;padding:9px;margin:6px 0;border:1px solid #ddd;border-radius:6px;font-size:14px;}
+input[type="time"]{width:100%;}
+input[type="submit"]{background-color:#064e3b;color:white;font-weight:bold;cursor:pointer;border:none;margin-top:10px;}
+footer{background:#022c22;color:white;text-align:center;padding:18px;font-size:13px;}
+.float-chat{
+position:fixed;
+right:20px;
+bottom:90px;
+z-index:999;
+}
+.float-whatsapp{
+position:fixed;
+right:20px;
+bottom:20px;
+z-index:999;
+}
+.float-whatsapp a{
+display:flex;
+align-items:center;
+justify-content:center;
+width:60px;
+height:60px;
+background-color:#25D366;
+border-radius:50%;
+text-decoration:none;
+font-size:28px;
+box-shadow:0 3px 10px rgba(0,0,0,0.3);
+}
+.float-chat a{
+display:block;
+background-color:#06C755;
+color:white;
+padding:12px 18px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+font-size:15px;
+box-shadow:0 3px 10px rgba(0,0,0,0.3);
+}
+.lang-content{display:none;}
+.lang-content.active{display:block;}
+.whatsapp-note{text-align:center;max-width:600px;margin:20px auto;padding:15px;background:rgba(37,211,102,0.1);border-radius:12px;}
+</style>
+</head>
+<body>
+<header>
+<nav>
+<div class="logo">🚙 Let's travel</div>
+<div class="menu">
+<a href="#home" class="lang-th">หน้าแรก</a>
+<a href="#home" class="lang-en">Home</a>
+
+<a href="#service" class="lang-th">บริการ & ราคา</a>
+<a href="#service" class="lang-en">Services & Prices</a>
+
+<a href="#car" class="lang-th">รถของเรา</a>
+<a href="#car" class="lang-en">Our Cars</a>
+
+<a href="#review" class="lang-th">รีวิวลูกค้า</a>
+<a href="#review" class="lang-en">Reviews</a>
+
+<a href="#booking" class="lang-th">จองรถ</a>
+<a href="#booking" class="lang-en">Booking</a>
+
+<a href="#contact" class="lang-th">ติดต่อ</a>
+<a href="#contact" class="lang-en">Contact</a>
+
+<select class="lang-selector" onchange="changeLang(this.value)" id="lang-select">
+<option value="th">🇹🇭 ไทย</option>
+<option value="en">🇬🇧 English</option>
+</select>
+</div>
+</nav>
+</header>
+
+<div class="hero" id="home">
+  <!-- ลบปุ่มออกแล้ว เหลือแค่รูปพื้นหลัง -->
+</div>
+
+<section id="service">
+<h2 class="section-title lang-content lang-th active">บริการของเรา & สถานที่ท่องเที่ยวยอดนิยม</h2>
+<h2 class="section-title lang-content lang-en">Our Services & Popular Destinations</h2>
+
+<div class="services">
+<div class="card">
+<h3 class="lang-content lang-th active">✈️ รับส่งสนามบิน</h3>
+<h3 class="lang-content lang-en">✈️ Airport Transfer</h3>
+
+<div class="price-tag lang-content lang-th active">เริ่มต้น 650 บาท / เที่ยว</div>
+<div class="price-tag lang-content lang-en">Starting from 650 THB / trip</div>
+
+<div class="promo-tag lang-content lang-th active">🔥 ลด 7% เมื่อจองล่วงหน้า</div>
+<div class="promo-tag lang-content lang-en">🔥 7% off advance booking</div>
+
+<p class="lang-content lang-th active">รอรับถึงที่สนามบิน สุวรรณภูมิ • ดอนเมือง • อู่ตะเภา เดินทางสะดวกสบายถึงจุดหมาย</p>
+<p class="lang-content lang-en">Pickup at Suvarnabhumi • Don Mueang • U-Tapao. Comfortable journey to your destination.</p>
+</div>
+
+<div class="card">
+<h3 class="lang-content lang-th active">🗺️ ทริปท่องเที่ยวรายวัน</h3>
+<h3 class="lang-content lang-en">🗺️ Daily Tour</h3>
+
+<div class="price-tag lang-content lang-th active">เริ่มต้น 2,200 บาท / 10 ชม</div>
+<div class="price-tag lang-content lang-en">Starting from 2,200 THB / 10 hrs</div>
+
+<div class="promo-tag lang-content lang-th active">🔥 ลด 7% จอง 2 วันขึ้นไป</div>
+<div class="promo-tag lang-content lang-en">🔥 7% off for 2+ days</div>
+
+<p class="lang-content lang-th active">เที่ยวสถานที่ยอดฮิต: อยุธยา • เขาใหญ่ • พัทยา • หัวหิน • นครนายก ปรับเส้นทางได้ตามใจ</p>
+<p class="lang-content lang-en">Popular routes: Ayutthaya • Khao Yai • Pattaya • Hua Hin • Nakhon Nayok. Custom routes available.</p>
+</div>
+
+<div class="card">
+<h3 class="lang-content lang-th active">🚗 เส้นทางยอดนิยมทั่วไทย</h3>
+<h3 class="lang-content lang-en">🚗 Popular Routes Across Thailand</h3>
+
+<div class="promo-tag lang-content lang-th active">📍 เส้นทางที่มีลูกค้านิยมมาก</div>
+<div class="promo-tag lang-content lang-en">📍 Most requested routes</div>
+
+<p class="lang-content lang-th active">
+🏝️ กรุงเทพ → พัทยา / เกาะล้าน<br>
+🌊 กรุงเทพ → หัวหิน / ชะอำ<br>
+⛰️ กรุงเทพ → เขาใหญ่ / ปากช่อง<br>
+🏯 กรุงเทพ → อยุธยา<br>
+🌴 กรุงเทพ → ระยอง / เกาะสมุย<br>
+❄️ เชียงใหม่ / เชียงราย / ภูเก็ต<br>
+✨ ปรับเส้นทางได้ทุกจุดตามต้องการ
+</p>
+<p class="lang-content lang-en">
+🏝️ Bangkok → Pattaya / Koh Larn<br>
+🌊 Bangkok → Hua Hin / Cha-am<br>
+⛰️ Bangkok → Khao Yai / Pak Chong<br>
+🏯 Bangkok → Ayutthaya<br>
+🌴 Bangkok → Rayong / Koh Samui<br>
+❄️ Chiang Mai / Chiang Rai / Phuket<br>
+✨ Customize your itinerary
+</p>
+</div>
+
+<div class="card">
+<h3 class="lang-content lang-th active">🌏 ทริปข้ามจังหวัด & ทัวร์หมู่คณะ</h3>
+<h3 class="lang-content lang-en">🌏 Inter-province & Group Tours</h3>
+
+<div class="price-tag lang-content lang-th active">ราคาประเมินฟรีตามระยะทาง</div>
+<div class="price-tag lang-content lang-en">Free quote by distance</div>
+
+<div class="promo-tag lang-content lang-th active">🔥 ส่วนลดพิเศษกลุ่ม 10 คนขึ้นไป</div>
+<div class="promo-tag lang-content lang-en">🔥 Special discount for groups 10+</div>
+
+<p class="lang-content lang-th active">บริการรับส่งทั่วประเทศ ทริปครอบครัว • ทัศนศึกษา • งานสัมมนา • เที่ยวยาวหลายวัน คนขับชำนาญเส้นทาง ปลอดภัย</p>
+<p class="lang-content lang-en">Travel nationwide. Family trips • School trips • Seminars • Multi-day tours. Experienced drivers & safe journey.</p>
+</div>
+</div>
+</section>
+
+<section id="car">
+<h2 class="section-title lang-content lang-th active">ประเภทรถของเรา</h2>
+<h2 class="section-title lang-content lang-en">Our Vehicles</h2>
+
+<div class="cars">
+<div class="card">
+<h3 class="lang-content lang-th active">รถเก๋ง 4 ที่นั่ง</h3>
+<h3 class="lang-content lang-en">Sedan, 4 seats</h3>
+
+<p class="lang-content lang-th active">เหมาะสำหรับ 2-3 คน • กระเป๋า 2-3 ใบ</p>
+<p class="lang-content lang-en">For 2-3 people • 2-3 suitcases</p>
+</div>
+
+<div class="card">
+<h3 class="lang-content lang-th active">SUV 5-6 ที่นั่ง</h3>
+<h3 class="lang-content lang-en">SUV, 5-6 seats</h3>
+
+<p class="lang-content lang-th active">กว้างขวาง นั่งสบาย • สัมภาระเยอะได้</p>
+<p class="lang-content lang-en">Spacious & comfortable • Extra luggage space</p>
+</div>
+
+<div class="card">
+<h3 class="lang-content lang-th active">รถตู้ VIP 9 ที่นั่ง</h3>
+<h3 class="lang-content lang-en">VIP Van, 9 seats</h3>
+
+<p class="lang-content lang-th active">สำหรับกลุ่มทัวร์ หรือครอบครัวใหญ่</p>
+<p class="lang-content lang-en">Perfect for groups & large families</p>
+</div>
+</div>
+</section>
+
+<section id="review">
+<h2 class="section-title lang-content lang-th active">⭐ รีวิวจากลูกค้า</h2>
+<h2 class="section-title lang-content lang-en">⭐ Customer Reviews</h2>
+
+<div class="review" style="max-width:420px;margin:0 auto;">
+<div class="card">
+<div class="star">⭐⭐⭐⭐⭐</div>
+<h3>คุณสมชาย</h3>
+<p class="lang-content lang-th active">คนขับสุภาพมาก รถสะอาด ตรงเวลา จะกลับมาใช้บริการอีกแน่นอนครับ</p>
+<p class="lang-content lang-en">Very polite driver, clean car and on time! I will use the service again.</p>
+</div>
+</div>
+</section>
+
+<section id="booking">
+<h2 class="section-title lang-content lang-th active">จองรถ</h2>
+<h2 class="section-title lang-content lang-en">Make a Booking</h2>
+
+<form action="https://formsubmit.co/df001045fa008649ff24b064159a1eac" method="POST" onsubmit="sendToWhatsApp(event)">
+  <input type="hidden" name="_subject" value="คำขอจองรถใหม่ - Let's Travel">
+  <input type="hidden" name="_captcha" value="false">
+  <input type="hidden" name="_template" value="table">
+
+<input type="text" name="ชื่อ-นามสกุล" placeholder="👤 ชื่อ - นามสกุล / Full Name" required>
+<input type="tel" name="เบอร์โทรศัพท์" placeholder="📞 เบอร์โทรศัพท์ / Phone Number" required>
+<select name="ประเภทรถ" required>
+<option value="" class="lang-content lang-th active">เลือกประเภทรถ</option>
+<option value="" class="lang-content lang-en">Select Vehicle Type</option>
+<option class="lang-content lang-th active" value="รถเก๋ง 4 ที่นั่ง">รถเก๋ง 4 ที่นั่ง</option>
+<option class="lang-content lang-en" value="Sedan, 4 seats">Sedan, 4 seats</option>
+<option class="lang-content lang-th active" value="SUV 5-6 ที่นั่ง">SUV 5-6 ที่นั่ง</option>
+<option class="lang-content lang-en" value="SUV, 5-6 seats">SUV, 5-6 seats</option>
+<option class="lang-content lang-th active" value="รถตู้ VIP 9 ที่นั่ง">รถตู้ VIP 9 ที่นั่ง</option>
+<option class="lang-content lang-en" value="VIP Van, 9 seats">VIP Van, 9 seats</option>
+</select>
+<input type="text" name="จุดรับ" placeholder="📍 จุดรับ / Pickup Location" required>
+<input type="text" name="จุดปลายทาง" placeholder="📍 จุดปลายทาง / Destination" required>
+
+<label class="lang-content lang-th active" style="color:#333;display:inline-block;margin-top:8px;">📅 วันที่เดินทาง</label>
+<label class="lang-content lang-en" style="color:#333;display:inline-block;margin-top:8px;">📅 Travel Date</label>
+<input type="date" name="วันที่เดินทาง" required>
+
+<label class="lang-content lang-th active" style="color:#333;display:inline-block;margin-top:8px;">⏰ เวลารับรถ</label>
+<label class="lang-content lang-en" style="color:#333;display:inline-block;margin-top:8px;">⏰ Pickup Time</label>
+<input type="time" name="เวลารับรถ" required>
+
+<textarea name="รายละเอียดเพิ่มเติม" rows="4" placeholder="รายละเอียดเพิ่มเติม: จำนวนคน กระเป๋า เที่ยวย่อย ฯลฯ / Additional details: passengers, luggage, stops"></textarea>
+<input type="submit" value="✅ ส่งคำขอจอง" id="submitBtn">
+</form>
+
+<div class="whatsapp-note">
+  <p class="lang-content lang-th active">📲 หรือแชทโดยตรงที่เบอร์: <strong>086-446-1296</strong></p>
+  <p class="lang-content lang-en">📲 Or chat directly: <strong>+66 86-446-1296</strong></p>
+  <a href="https://wa.me/66864461296?text=สวัสดีครับ สนใจจองรถครับ 🚗" target="_blank" style="display:inline-block;background-color:#25D366;color:white;padding:10px 24px;border-radius:50px;text-decoration:none;font-weight:bold;margin-top:8px;">💬 เปิดแชท WhatsApp</a>
+</div>
+</section>
+
+<section id="contact">
+<h2 class="section-title lang-content lang-th active">ติดต่อเรา</h2>
+<h2 class="section-title lang-content lang-en">Contact Us</h2>
+
+<div style="text-align:center;font-size:15px;line-height:2;">
+<p>📞 <span class="lang-th">โทร</span><span class="lang-en">Phone</span>: <a href="tel:0864461296" style="color:#86efac;">086-446-1296</a></p>
+<p>💬 WhatsApp: <a href="https://wa.me/66864461296" target="_blank" style="color:#25D366;">+66 86-446-1296</a></p>
+<p>📩 <span class="lang-th">อีเมล</span><span class="lang-en">Email</span>: <a href="mailto:aloha7891@gmail.com" style="color:#86efac;">aloha7891@gmail.com</a></p>
+<p>💬 <span class="lang-th">แชท LINE</span><span class="lang-en">LINE Chat</span>: <a href="https://line.me/ti/p/44D_95wkDM" target="_blank" style="color:#86efac;">https://line.me/ti/p/44D_95wkDM</a></p>
+<p>📍 <span class="lang-th">ที่อยู่: กรุงเทพมหานคร ประเทศไทย</span><span class="lang-en">Address: Bangkok, Thailand</span></p>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Let's travel • <span class="lang-th">บริการเช่ารถพร้อมคนขับทั่วไทย</span><span class="lang-en">Private Car Rental Service Thailand</span></p>
+</footer>
+
+<div class="float-chat">
+<a href="https://line.me/ti/p/44D_95wkDM" target="_blank">💬 <span class="lang-th">แชท LINE</span><span class="lang-en">LINE Chat</span></a>
+</div>
+
+<div class="float-whatsapp">
+<a href="https://wa.me/66864461296?text=สวัสดีครับ สนใจจองรถครับ 🚗" target="_blank">💚</a>
+</div>
+
+<script>
+function changeLang(lang) {
+  document.getElementById('html-lang').setAttribute('lang', lang);
+  document.querySelectorAll('.lang-content').forEach(el => el.classList.remove('active'));
+  document.querySelectorAll('.menu a').forEach(el => el.style.display = 'none');
+  document.querySelectorAll('.lang-' + lang).forEach(el => {
+    el.classList.add('active');
+    el.style.display = 'inline-block';
+  });
+}
+document.addEventListener('DOMContentLoaded', function() {
+  changeLang('th');
+});
+
+function sendToWhatsApp(e) {
+  const form = e.target;
+  const formData = new FormData(form);
+  
+  let msg = "🚗 คำขอจองรถใหม่%0A%0A";
+  msg += "👤 ชื่อ: " + encodeURIComponent(formData.get("ชื่อ-นามสกุล")) + "%0A";
+  msg += "📞 เบอร์: " + encodeURIComponent(formData.get("เบอร์โทรศัพท์")) + "%0A";
+  msg += "🚙 ประเภทรถ: " + encodeURIComponent(formData.get("ประเภทรถ")) + "%0A";
+  msg += "📍 จุดรับ: " + encodeURIComponent(formData.get("จุดรับ")) + "%0A";
+  msg += "🏁 ปลายทาง: " + encodeURIComponent(formData.get("จุดปลายทาง")) + "%0A";
+  msg += "📅 วันที่: " + encodeURIComponent(formData.get("วันที่เดินทาง")) + "%0A";
+  msg += "⏰ เวลา: " + encodeURIComponent(formData.get("เวลารับรถ"));
+  
+  if(formData.get("รายละเอียดเพิ่มเติม")) {
+    msg += "%0A
