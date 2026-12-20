@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://letstravel789.github.io/lets-travel/sitemap.xml
+
