@@ -187,6 +187,22 @@ footer{padding:25px 18px;text-align:center;color:#b9d2c4;background:#031b14f2;bo
 }
 @media(max-width:360px){.menu a{font-size:10px;padding:5px}.why-grid{grid-template-columns:1fr}.route-price span{font-size:10px}.route-price strong{font-size:15px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+/* Service page directory links */
+.service-directory{margin:28px 0 8px;padding:24px;border:1px solid rgba(201,164,92,.35);border-radius:20px;background:linear-gradient(135deg,rgba(7,59,46,.06),rgba(201,164,92,.08))}
+.service-directory h3{margin:0 0 8px;color:var(--green,#073b2e);font-size:clamp(19px,2.5vw,25px)}
+.service-directory>p{margin:0 0 18px;color:#52635c;line-height:1.7}
+.service-directory-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.service-directory-card{display:flex;flex-direction:column;gap:8px;padding:16px;background:#fff;border:1px solid rgba(7,59,46,.12);border-radius:14px}
+.service-directory-card strong{color:var(--green,#073b2e);font-size:16px}
+.service-directory-card span{font-size:13px;color:#64736d;line-height:1.5}
+.service-directory-card a{display:inline-flex;align-self:flex-start;margin-top:3px;padding:9px 14px;border-radius:9px;background:linear-gradient(135deg,#0d7555,#073b2e);color:#fff;text-decoration:none;font-weight:700;font-size:13px}
+.service-directory-card a:hover{filter:brightness(1.12);transform:translateY(-1px)}
+.route-page-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px}
+.route-page-links a{padding:8px 12px;border:1px solid rgba(7,59,46,.2);border-radius:999px;color:var(--green,#073b2e);font-size:12px;font-weight:700;text-decoration:none;background:#fff}
+.route-page-links a:hover{background:#edf6f1}
+@media(max-width:600px){.service-directory{padding:17px}.service-directory-grid{grid-template-columns:1fr}.service-directory-card{padding:14px}}
+
 </style>
 <script type="application/ld+json">
 {
@@ -243,12 +259,17 @@ footer{padding:25px 18px;text-align:center;color:#b9d2c4;background:#031b14f2;bo
    <h3>รับส่งสนามบิน</h3><div class="price-tag">เริ่มต้น 650 บาท / เที่ยว</div>
    <p>บริการรับส่งสนามบินสุวรรณภูมิ • ดอนเมือง รับส่งถึงสนามบิน โรงแรม หรือสถานที่นัดหมาย</p>
    <div class="airport-trust"><span>✓ คนขับมืออาชีพ สุภาพ มีประสบการณ์</span><span>✓ รถสะอาด สะดวกสบาย พร้อมเดินทาง</span><span>✓ นัดหมายเวลาและจุดรับล่วงหน้า</span><span>✓ แจ้งราคาให้ทราบก่อนยืนยันการจอง</span></div>
+   <div class="route-page-links">
+    <a href="/lets-travel/suvarnabhumi-airport/">สนามบินสุวรรณภูมิ (BKK)</a>
+    <a href="/lets-travel/don-mueang-airport/">สนามบินดอนเมือง (DMK)</a>
+   </div>
    <a class="premium-btn" href="#booking">จองรถรับส่งสนามบิน →</a>
   </article>
   <article class="card">
    <img src="https://raw.githubusercontent.com/Letstravel789/lets-travel/main/1796572773016.jpg" alt="รถเช่าพร้อมคนขับสำหรับทัวร์ส่วนตัว" loading="lazy" decoding="async">
    <h3>บริการท่องเที่ยวส่วนตัวรายวัน</h3><div class="price-tag">เริ่มต้น 2,200 บาท / 10 ชั่วโมง</div><div class="promo-tag">เที่ยวได้ตามใจ ออกแบบการเดินทางได้เอง</div>
    <p>ท่องเที่ยวกรุงเทพฯ • อยุธยา • เขาใหญ่ • พัทยา • หัวหิน • กาญจนบุรี พร้อมรถส่วนตัวและคนขับดูแลตลอดทริป</p>
+   <a class="premium-btn" href="/lets-travel/private-tour/">ดูรายละเอียดทัวร์ส่วนตัว →</a>
   </article>
   <article class="card">
    <h3>เส้นทางท่องเที่ยวยอดนิยมทั่วไทย</h3><div class="promo-tag">เลือกจุดหมาย แล้วให้เราดูแลการเดินทาง</div>
@@ -273,6 +294,25 @@ footer{padding:25px 18px;text-align:center;color:#b9d2c4;background:#031b14f2;bo
   </article>
  </div>
  <div class="price-note"><strong>หมายเหตุเกี่ยวกับราคา:</strong> ราคาที่แสดงเป็นราคาเริ่มต้นสำหรับเส้นทางหรือบริการตามเงื่อนไขที่ตกลงกัน ราคาสุดท้ายอาจเปลี่ยนแปลงตามจุดรับ–ส่ง ประเภทรถ วันและเวลาเดินทาง ระยะเวลาการใช้รถ และรายละเอียดการเดินทาง ทีมงานจะแจ้งราคาให้ทราบก่อนยืนยันการจอง กรุณาสอบถามเรื่องค่าทางด่วน ค่าจอดรถ และค่าใช้จ่ายเพิ่มเติม (ถ้ามี) ก่อนยืนยันทุกครั้ง</div>
+</div>
+ <div class="service-directory">
+  <h3>เลือกดูรายละเอียดบริการ</h3>
+  <p>เปิดดูข้อมูลแต่ละบริการ เส้นทาง ราคาเริ่มต้น และรายละเอียดการจองได้จากหน้าบริการโดยตรง</p>
+  <div class="service-directory-grid">
+   <article class="service-directory-card"><strong>รับส่งสนามบินสุวรรณภูมิ</strong><span>บริการรับส่ง BKK ไปกรุงเทพฯ พัทยา หัวหิน เขาใหญ่ และจังหวัดใกล้เคียง</span><a href="/lets-travel/suvarnabhumi-airport/">ดูหน้าสุวรรณภูมิ →</a><div class="route-page-links"><a href="/lets-travel/suvarnabhumi-airport/en/">English</a><a href="/lets-travel/suvarnabhumi-airport/zh/">中文</a></div></article>
+   <article class="service-directory-card"><strong>รับส่งสนามบินดอนเมือง</strong><span>บริการรับส่ง DMK ระหว่างสนามบิน โรงแรม และจุดหมายปลายทาง</span><a href="/lets-travel/don-mueang-airport/">ดูหน้าดอนเมือง →</a><div class="route-page-links"><a href="/lets-travel/don-mueang-airport/en/">English</a><a href="/lets-travel/don-mueang-airport/zh/">中文</a></div></article>
+   <article class="service-directory-card"><strong>รถเช่าพร้อมคนขับ</strong><span>เลือกรถเก๋ง SUV หรือรถตู้ สำหรับเดินทางส่วนตัวทั่วประเทศไทย</span><a href="/lets-travel/car-with-driver/">ดูบริการรถพร้อมคนขับ →</a><div class="route-page-links"><a href="/lets-travel/car-with-driver/en/">English</a><a href="/lets-travel/car-with-driver/zh/">中文</a></div></article>
+   <article class="service-directory-card"><strong>ทัวร์ส่วนตัวในประเทศไทย</strong><span>จัดทริปตามความสนใจ เที่ยววัด ตลาด อาหาร และสถานที่ยอดนิยม</span><a href="/lets-travel/private-tour/">ดูหน้าทัวร์ส่วนตัว →</a><div class="route-page-links"><a href="/lets-travel/private-tour/en/">English</a><a href="/lets-travel/private-tour/zh/">中文</a></div></article>
+  </div>
+  <h3 style="margin-top:24px">เส้นทางยอดนิยม</h3>
+  <div class="route-page-links">
+   <a href="/lets-travel/bangkok-to-pattaya/">กรุงเทพฯ – พัทยา</a>
+   <a href="/lets-travel/bangkok-to-hua-hin/">กรุงเทพฯ – หัวหิน</a>
+   <a href="/lets-travel/bangkok-to-khao-yai/">กรุงเทพฯ – เขาใหญ่</a>
+   <a href="/lets-travel/bangkok-to-kanchanaburi/">กรุงเทพฯ – กาญจนบุรี</a>
+   <a href="/lets-travel/bangkok-to-ayutthaya/">กรุงเทพฯ – อยุธยา</a>
+  </div>
+ </div>
 </div></section>
 
 <section id="booking-process"><div class="section-inner">
