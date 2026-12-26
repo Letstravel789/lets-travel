@@ -1290,71 +1290,21 @@ document.addEventListener('click',function(e){
  }
 
 });
-/* WEB3FORMS SUBMISSION + THANK YOU REDIRECT */
+/* WEB3FORMS NATIVE SUBMISSION + THANK YOU */
 
 const bookingForm = document.querySelector('.booking-form');
 
 if (bookingForm) {
-  bookingForm.addEventListener('submit', async function(e) {
-    e.preventDefault();
+  bookingForm.addEventListener('submit', function(e) {
 
-    const submitBtn = bookingForm.querySelector('.submit-btn');
-    const originalText = submitBtn ? submitBtn.textContent : '';
-
-    if (submitBtn) {
-      submitBtn.disabled = true;
-      submitBtn.textContent = 'กำลังส่งข้อมูล...';
+    if (!bookingForm.checkValidity()) {
+      return;
     }
-
-    let status = bookingForm.querySelector('.booking-submit-status');
-
-    if (!status) {
-      status = document.createElement('p');
-      status.className = 'booking-submit-status';
-      status.style.cssText =
-        'text-align:center;margin-top:12px;color:#ead7a7;font-size:13px;';
-      if (submitBtn) {
-        submitBtn.insertAdjacentElement('afterend', status);
-      } else {
-        bookingForm.appendChild(status);
-      }
-    }
-
-    status.textContent = '';
 
     try {
-      const response = await fetch(
-        'https://api.web3forms.com/submit',
-        {
-          method: 'POST',
-          body: new FormData(bookingForm),
-          headers: { 'Accept': 'application/json' }
-        }
-      );
+      sessionStorage.setItem('letsTravelBookingPending', '1');
+    } catch (error) {}
 
-      const result = await response.json();
-
-      if (response.ok && result.success === true) {
-        try {
-          sessionStorage.setItem('letsTravelBookingPending', '1');
-        } catch (error) {}
-
-        window.location.assign(
-          'https://letstravel789.github.io/lets-travel/thankyou.html'
-        );
-        return;
-      }
-
-      throw new Error(result.message || 'ส่งข้อมูลไม่สำเร็จ');
-    } catch (error) {
-      status.textContent =
-        'ส่งข้อมูลไม่สำเร็จ กรุณาตรวจสอบอินเทอร์เน็ตและลองอีกครั้ง';
-
-      if (submitBtn) {
-        submitBtn.disabled = false;
-        submitBtn.textContent = originalText;
-      }
-    }
   });
 }
 </script>
