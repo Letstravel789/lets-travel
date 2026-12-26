@@ -1290,21 +1290,70 @@ document.addEventListener('click',function(e){
  }
 
 });
-/* WEB3FORMS NATIVE SUBMISSION + THANK YOU */
+/* WEB3FORMS SUBMISSION + THANK YOU REDIRECT */
 
 const bookingForm = document.querySelector('.booking-form');
 
 if (bookingForm) {
-  bookingForm.addEventListener('submit', function(e) {
+  bookingForm.addEventListener('submit', async function(e) {
+    e.preventDefault();
 
     if (!bookingForm.checkValidity()) {
+      bookingForm.reportValidity();
       return;
     }
 
-    try {
-      sessionStorage.setItem('letsTravelBookingPending', '1');
-    } catch (error) {}
+    const submitBtn = bookingForm.querySelector('.submit-btn');
+    const originalText = submitBtn.textContent;
 
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'กำลังส่งข้อมูล...';
+
+    let status = bookingForm.querySelector('.booking-submit-status');
+
+    if (!status) {
+      status = document.createElement('p');
+      status.className = 'booking-submit-status';
+      status.style.cssText =
+        'text-align:center;margin-top:12px;color:#ead7a7;font-size:13px;';
+      submitBtn.insertAdjacentElement('afterend', status);
+    }
+
+    status.textContent = '';
+
+    try {
+      const response = await fetch(
+        'https://api.web3forms.com/submit',
+        {
+          method: 'POST',
+          body: new FormData(bookingForm),
+          headers: { 'Accept': 'application/json' }
+        }
+      );
+
+      const result = await response.json();
+
+      if (response.ok && result.success === true) {
+        try {
+          sessionStorage.setItem('letsTravelBookingPending', '1');
+        } catch (error) {}
+
+        window.location.assign(
+          'https://letstravel789.github.io/lets-travel/thankyou.html'
+        );
+        return;
+      }
+
+      throw new Error(
+        result.message || 'ไม่สามารถส่งข้อมูลได้ กรุณาลองอีกครั้ง'
+      );
+
+    } catch (error) {
+      status.textContent =
+        'ส่งข้อมูลไม่สำเร็จ กรุณาตรวจสอบอินเทอร์เน็ตและลองอีกครั้ง';
+      submitBtn.disabled = false;
+      submitBtn.textContent = originalText;
+    }
   });
 }
 </script>
