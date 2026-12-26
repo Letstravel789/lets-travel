@@ -4,7 +4,15 @@
   <url>
     <loc>https://letstravel789.github.io/lets-travel/</loc>
   </url>
+<!-- ENGLISH HOMEPAGE -->
+<url>
+  <loc>https://letstravel789.github.io/lets-travel/en/</loc>
+</url>
 
+<!-- CHINESE HOMEPAGE -->
+<url>
+  <loc>https://letstravel789.github.io/lets-travel/zh/</loc>
+</url>
   <!-- THAI -->
   <url><loc>https://letstravel789.github.io/lets-travel/car-with-driver/</loc></url>
   <url><loc>https://letstravel789.github.io/lets-travel/suvarnabhumi-airport/</loc></url>
