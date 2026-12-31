@@ -10,9 +10,9 @@
 
 
 
-<title>Private Car Rental Thailand with Driver | Let's Travel Thailand</title>
+<title>Private Car Rental with Driver in Thailand | Airport Transfer & Tours</title>
 
-<meta name="description" content="Book private car rental in Thailand with a professional driver. Airport transfers from Bangkok, Suvarnabhumi and Don Mueang to Pattaya, Hua Hin, Khao Yai and more. Get a quote from Let's Travel Thailand.">
+<meta name="description" content="Book a private car rental with driver in Thailand. Professional drivers, Bangkok airport transfers from Suvarnabhumi and Don Mueang, private vans and transfers to Pattaya, Hua Hin and other destinations. Contact Let's Travel Thailand for prices and availability.">
 
 <meta name="author" content="Let's Travel Thailand">
 
@@ -299,7 +299,12 @@ box-shadow:0 12px 35px #0003;transition:.25s
 }
 
 .card:hover{transform:translateY(-3px);border-color:#c9a45c88}
-
+/* Full Width Popular Routes */
+.route-card-full{
+  grid-column:1 / -1;
+  width:100%;
+  max-width:none;
+}
 .card img{
 
 display:block;width:100%;height:205px;object-fit:cover;
@@ -344,7 +349,15 @@ text-decoration:none;margin-top:15px;cursor:pointer
 
 #routeSlider{display:flex;transition:transform .5s ease}
 
-#routeSlider img{min-width:100%;width:100%;height:210px;object-fit:cover;margin:0;border-radius:0}
+#routeSlider img{
+  min-width:100%;
+  width:100%;
+  height:320px;
+  object-fit:cover;
+  object-position:center;
+  margin:0;
+  border-radius:0;
+}
 
 .route-list{color:#d7e9df;font-size:13px;line-height:2;margin-top:12px}
 
@@ -821,6 +834,75 @@ padding:8px 5px;border-radius:10px;text-decoration:none;font-size:13px;font-weig
   text-shadow:0 5px 30px #0008;
 
 }
+.seo-read-more {
+  display: block;
+  width: 100%;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(201,164,92,.3);
+}
+
+.seo-read-more summary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 44px;
+  box-sizing: border-box;
+  padding: 10px 14px;
+  border-radius: 25px;
+  cursor: pointer;
+  color: #ead7a7;
+  background: linear-gradient(135deg,#0d7555,#073b2e);
+  border: 1px solid #c9a45c;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.45;
+  text-align: center;
+  list-style: none;
+}
+
+.seo-read-more summary::-webkit-details-marker {
+  display: none;
+}
+
+.seo-read-more summary::after {
+  content: " +";
+  flex: 0 0 auto;
+  margin-left: 5px;
+}
+
+.seo-read-more[open] summary::after {
+  content: " −";
+}
+
+.seo-extra-content {
+  padding: 14px 2px 2px;
+  line-height: 1.75;
+}
+
+.seo-extra-content h4 {
+  margin: 14px 0 5px;
+  color: #b9e5d1;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.seo-extra-content p {
+  margin: 7px 0 10px;
+}
+
+@media(max-width:700px) {
+  .service-card-airport {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .seo-read-more summary {
+    font-size: 12px;
+    padding: 10px 11px;
+  }
+}
 
 </style>
 
@@ -1022,7 +1104,7 @@ padding:8px 5px;border-radius:10px;text-decoration:none;font-size:13px;font-weig
 
 <h2 class="hero-subheading">
 
-  Airport Transfers &amp; Private Tours
+Thailand Private Driver, Airport Transfers &amp; Private Van Services
 
 </h2>
 
@@ -1030,7 +1112,7 @@ padding:8px 5px;border-radius:10px;text-decoration:none;font-size:13px;font-weig
 
 <p>
 
-   Looking for a private car with driver in Thailand?
+Looking for a reliable Thailand private driver? Book a private car or van with a professional driver for airport transfers, city travel and private trips throughout Thailand.
 
    We provide private cars and vans, Suvarnabhumi and Don Mueang airport transfers,
 
@@ -1170,45 +1252,64 @@ padding:8px 5px;border-radius:10px;text-decoration:none;font-size:13px;font-weig
 
   <div class="services">
 
-   <article class="card">
+   <article class="card service-card-airport">
 
-    <img src="https://raw.githubusercontent.com/Letstravel789/lets-travel/main/1796921429442.jpg" alt="Private airport transfer service from Suvarnabhumi and Don Mueang Airport in Bangkok" loading="lazy" decoding="async">
+     <img src="https://raw.githubusercontent.com/Letstravel789/lets-travel/main/1796921429442.jpg" alt="Bangkok Airport Transfer Service with Private Driver" loading="lazy" decoding="async">
 
-    <h3>Airport Transfer Service</h3>
+     <h3>Airport Transfer Service</h3>
+     <div class="price-tag">Starting from THB 650 / trip</div>
+     <p>Private transfers to and from Suvarnabhumi Airport (BKK) and Don Mueang Airport (DMK). Travel between the airports, hotels, Bangkok and nearby destinations with a pre-arranged pick-up.</p>
 
-    <div class="price-tag">Starting from THB 650 / trip</div>
+     <div class="airport-trust">
+      <span>✓ Experienced and courteous drivers</span>
+      <span>✓ Clean and comfortable vehicles</span>
+      <span>✓ Pick-up time and location arranged in advance</span>
+      <span>✓ Price provided before booking confirmation</span>
+     </div>
 
-    <p>Private transfers to and from Suvarnabhumi Airport (BKK) and Don Mueang Airport (DMK). Travel between the airports, hotels, Bangkok and nearby destinations with a pre-arranged pick-up.</p>
+     <details class="seo-read-more">
+      <summary>Read More About Airport Transfers &amp; Routes</summary>
+      <div class="seo-extra-content">
 
-    <div class="airport-trust">
+       <h4>Bangkok Airport Taxi and Private Transfer</h4>
+       <p>Looking for a Bangkok airport transfer? We provide private taxi services from Suvarnabhumi Airport and Don Mueang Airport to Bangkok hotels, city locations and Pattaya.</p>
+       <p>Book a private taxi from Bangkok Airport to Pattaya with a professional driver. Contact Let's Travel Thailand for transfer prices and vehicle availability.</p>
 
-     <span>✓ Experienced and courteous drivers</span>
+       <h4>Bangkok Airport to City Private Taxi</h4>
+       <p>Need a taxi from Bangkok Airport to the city? Let's Travel Thailand provides private transfers from Suvarnabhumi Airport and Don Mueang Airport to Bangkok hotels, city locations and residences. Enjoy convenient airport pickup with a professional driver. Contact us for a transfer quotation.</p>
 
-     <span>✓ Clean and comfortable vehicles</span>
+       <h4>Bangkok to Pattaya Private Taxi Service</h4>
+       <p>Looking for a taxi from Bangkok to Pattaya? Let's Travel Thailand provides private car transfers from Bangkok hotels, Suvarnabhumi Airport and Don Mueang Airport to Pattaya.</p>
+       <p>Enjoy a comfortable Bangkok to Pattaya private transfer with an experienced driver. Contact our team for prices and vehicle availability.</p>
 
-     <span>✓ Pick-up time and location arranged in advance</span>
+       <h4>Bangkok to Pattaya Taxi Fare and Transfer Price</h4>
+       <p>Looking for a Bangkok to Pattaya taxi fare? Our private transfer prices depend on the vehicle type, pick-up location and travel requirements. Contact Let's Travel Thailand for a quotation and confirmed booking price before your journey.</p>
 
-     <span>✓ Price provided before booking confirmation</span>
+       <h4>Suvarnabhumi Airport to Pattaya Private Taxi</h4>
+       <p>Need a taxi from Suvarnabhumi Airport to Pattaya? Let's Travel Thailand offers private airport transfers from Bangkok Suvarnabhumi Airport to Pattaya hotels and destinations. Travel comfortably with a professional driver. Contact us for your transfer quotation.</p>
 
-    </div>
+       <h4>Don Mueang Airport to Bangkok Private Transfer</h4>
+       <p>Looking for transport from Don Mueang Airport to Bangkok? Let's Travel Thailand provides private airport transfers from Don Mueang Airport to Bangkok hotels, city locations and nearby destinations.</p>
+       <p>Book a private Don Mueang airport transfer with a professional driver. Contact our team for prices and vehicle availability.</p>
 
-    <div class="route-page-links">
+       <h4>Bangkok Hotel to Airport Private Transfer</h4>
+       <p>Need a private transfer between your Bangkok hotel and the airport? Let's Travel Thailand provides comfortable private car services to and from Suvarnabhumi Airport and Don Mueang Airport. Book your airport pickup or drop-off with a professional driver.</p>
 
-     <a href="/lets-travel/suvarnabhumi-airport/en/">Suvarnabhumi Airport (BKK)</a>
+      </div>
+     </details>
 
-     <a href="/lets-travel/don-mueang-airport-transfer/en/">Don Mueang Airport (DMK)</a>
+     <div class="route-page-links">
+      <a href="/lets-travel/suvarnabhumi-airport/en/">Suvarnabhumi Airport (BKK)</a>
+      <a href="/lets-travel/don-mueang-airport-transfer/en/">Don Mueang Airport (DMK)</a>
+     </div>
 
-    </div>
+     <a class="premium-btn" href="#booking">Book an Airport Transfer →</a>
 
-    <a class="premium-btn" href="#booking">Book an Airport Transfer →</a>
+    </article>
 
-   </article>
+    <article class="card">
 
-
-
-   <article class="card">
-
-    <img src="https://raw.githubusercontent.com/Letstravel789/lets-travel/main/1796572773016.jpg" alt="Private car with professional driver for sightseeing tours in Thailand" loading="lazy" decoding="async">
+    <img src="https://raw.githubusercontent.com/Letstravel789/lets-travel/main/1796572773016.jpg" alt="Private Day Tour in Thailand with Professional Driver" loading="lazy" decoding="async">
 
     <h3>Private Day Tour</h3>
 
@@ -1224,7 +1325,7 @@ padding:8px 5px;border-radius:10px;text-decoration:none;font-size:13px;font-weig
 
 
 
-   <article class="card">
+   <article class="card route-card-full">
 
     <h3>Popular Private Car Routes in Thailand</h3>
 
@@ -1340,7 +1441,7 @@ padding:8px 5px;border-radius:10px;text-decoration:none;font-size:13px;font-weig
 
     <strong>Private Car Rental with Driver</strong>
 
-    <span>Choose a sedan, SUV or van for private travel throughout Thailand.</span>
+ <span>Choose a sedan, SUV or private van rental with driver in Thailand for airport transfers, city travel and long-distance journeys.</span>
 
     <a href="/lets-travel/car-with-driver/en/">View Private Car Service →</a>
 
@@ -1504,147 +1605,84 @@ service and booking details.
 
    <span class="section-label">SERVICE AREAS</span>
 
-   <h2 class="section-title">Our Airport Transfer &amp; Private Car Service Areas</h2>
+<h2 class="section-title">Our Private Transfer Service Areas in Thailand</h2>
 
    <div class="section-line"></div>
 
-   <p class="section-description">Private transfers and journeys from Bangkok to popular destinations, as well as other locations in Thailand by arrangement.</p>
+<p class="section-description">
+Explore our private car with driver services from Bangkok to Pattaya, Hua Hin, Khao Yai, Ayutthaya, Kanchanaburi and other destinations throughout Thailand.
+</p>
 
   </div>
 
 
 
-  <div class="coverage-grid">
+  <div class="area-slideshow" id="serviceAreaSlideshow" aria-label="Thailand service areas photo slideshow">
 
-   <article class="card coverage-card">
-
-    <img src="https://images.unsplash.com/photo-1777349570739-8d60d9e1803c?auto=format&amp;fit=crop&amp;fm=jpg&amp;q=80&amp;w=1200" alt="Bangkok Grand Palace and private city transfer service"loading="lazy" decoding="async">
-
-    <h3>Bangkok</h3>
-
-    <p>Private transfers in Bangkok to hotels, tourist attractions and meeting points.</p>
-
-    <small class="photo-credit">Photo: <a href="https://unsplash.com/photos/grand-palace-complex-with-ornate-architecture-and-flag-i-Qh4VcS5ew" target="_blank" rel="noopener noreferrer">Unsplash</a></small>
-
+   <article class="area-slide is-active" aria-hidden="false">
+    <img src="https://images.unsplash.com/photo-1792768148322-68cbf861bf95?auto=format&amp;fit=crop&amp;w=2200&amp;q=85" alt="Wat Arun temple beside the Chao Phraya River at golden hour in Bangkok" loading="eager" fetchpriority="high" decoding="async">
+    <div class="area-caption"><span class="area-kicker">Thailand · Service Areas</span><h3>Bangkok</h3><a class="area-credit" href="https://unsplash.com/photos/wat-arun-temple-in-bangkok-H3pF3zZMiAQ" target="_blank" rel="noopener noreferrer">Photo: Kelvin Zyteng / Unsplash</a></div>
    </article>
 
-
-
-   <article class="card coverage-card">
-
-    <img src="https://images.unsplash.com/photo-1568656038091-661f9d284b72?auto=format&amp;fit=crop&amp;fm=jpg&amp;q=80&amp;w=1200"alt="Pattaya city destination for private transfer from Bangkok"loading="lazy" decoding="async">
-
-    <h3>Pattaya</h3>
-
-    <p>Bangkok to Pattaya — starting from THB 1,450.</p>
-
-    <small class="photo-credit">Photo: <a href="https://unsplash.com/photos/pattaya-signage-TkgDwiFjE-I" target="_blank" rel="noopener noreferrer">Unsplash</a></small>
-
+   <article class="area-slide" aria-hidden="true">
+    <img src="https://images.unsplash.com/photo-1752543523192-328453b90e9b?auto=format&amp;fit=crop&amp;w=2200&amp;q=85" alt="The real Sanctuary of Truth wooden temple beside the sea in Pattaya" loading="lazy" decoding="async">
+    <div class="area-caption"><span class="area-kicker">Thailand · Service Areas</span><h3>Pattaya</h3><a class="area-credit" href="https://unsplash.com/photos/a-large-intricate-wooden-temple-sits-by-the-sea-P8tNRUfwOa0" target="_blank" rel="noopener noreferrer">Photo: Vishal Chokkala / Unsplash</a></div>
    </article>
 
-
-
-   <article class="card coverage-card">
-
-    <img src="https://images.unsplash.com/photo-1677053694723-b13b41063f92?auto=format&amp;fit=crop&amp;fm=jpg&amp;q=80&amp;w=1200" alt="Hua Hin beach destination for private car transfer"loading="lazy" decoding="async">
-
-    <h3>Hua Hin</h3>
-
-    <p>Bangkok to Hua Hin — starting from THB 1,650.</p>
-
-    <small class="photo-credit">Photo: <a href="https://unsplash.com/photos/an-aerial-view-of-a-beach-with-a-boat-in-the-water-48ZjXYF0T_U" target="_blank" rel="noopener noreferrer">Unsplash</a></small>
-
+   <article class="area-slide" aria-hidden="true">
+    <img src="https://images.unsplash.com/photo-1677053694723-b13b41063f92?auto=format&amp;fit=crop&amp;w=2200&amp;q=85" alt="Aerial view of the coastline at Hua Hin Beach, Thailand" loading="lazy" decoding="async">
+    <div class="area-caption"><span class="area-kicker">Thailand · Service Areas</span><h3>Hua Hin</h3><a class="area-credit" href="https://unsplash.com/photos/an-aerial-view-of-a-beach-with-a-boat-in-the-water-48ZjXYF0T_U" target="_blank" rel="noopener noreferrer">Photo: Yannick Apollon / Unsplash</a></div>
    </article>
 
-
-
-   <article class="card coverage-card">
-
-    <img src="https://images.unsplash.com/photo-1601225612399-46e1fd6b9e90?auto=format&amp;fit=crop&amp;fm=jpg&amp;q=80&amp;w=1200" alt="Khao Yai nature destination for private driver tours" loading="lazy" decoding="async">
-
-    <h3>Khao Yai</h3>
-
-    <p>Bangkok to Khao Yai — starting from THB 1,650.</p>
-
-    <small class="photo-credit">Photo: <a href="https://unsplash.com/photos/green-trees-on-mountain-under-blue-sky-during-daytime-uWsB29CtDIA" target="_blank" rel="noopener noreferrer">Unsplash</a></small>
-
+   <article class="area-slide" aria-hidden="true">
+    <img src="https://images.unsplash.com/photo-1748966006642-99e99cdb20d5?auto=format&amp;fit=crop&amp;w=2200&amp;q=85" alt="Green fields and forest landscape in Khao Yai National Park, Nakhon Ratchasima" loading="lazy" decoding="async">
+    <div class="area-caption"><span class="area-kicker">Thailand · Service Areas</span><h3>Khao Yai</h3><a class="area-credit" href="https://unsplash.com/photos/blue-sky-and-green-hills-create-a-scenic-landscape-624Ozdmh3m4" target="_blank" rel="noopener noreferrer">Photo: Nopparuj Lamaikul / Unsplash</a></div>
    </article>
 
-
-
-   <article class="card coverage-card">
-
-    <img src="https://images.unsplash.com/photo-1768745266768-4484a8bc7609?auto=format&amp;fit=crop&amp;fm=jpg&amp;q=80&amp;w=1200" alt="Wat Mahathat historic temple in Ayutthaya" loading="lazy" decoding="async">
-
-    <h3>Ayutthaya</h3>
-
-    <p>Bangkok to Ayutthaya — starting from THB 1,450.</p>
-
-    <small class="photo-credit">Photo: <a href="https://unsplash.com/photos/ancient-temple-ruins-bathed-in-soft-sunlight-3pHxHNV4Cn0" target="_blank" rel="noopener noreferrer">Unsplash</a></small>
-
+   <article class="area-slide" aria-hidden="true">
+    <img src="https://images.unsplash.com/photo-1680960395754-50ab855f5d9a?auto=format&amp;fit=crop&amp;w=2200&amp;q=85" alt="Wat Chaiwatthanaram historic temple in Ayutthaya, Thailand" loading="lazy" decoding="async">
+    <div class="area-caption"><span class="area-kicker">Thailand · Service Areas</span><h3>Ayutthaya</h3><a class="area-credit" href="https://unsplash.com/photos/a-very-tall-building-with-many-spires-on-top-of-it-c9lwwUqes90" target="_blank" rel="noopener noreferrer">Photo: Hongbin / Unsplash</a></div>
    </article>
 
-
-
-   <article class="card coverage-card">
-
-    <img src="https://images.unsplash.com/photo-1639573224055-5615aa9f3e13?auto=format&amp;fit=crop&amp;fm=jpg&amp;q=80&amp;w=1200" alt="Rayong beach destination for private transfer from Bangkok" loading="lazy" decoding="async">
-
-    <h3>Rayong</h3>
-
-    <p>Bangkok to Rayong — starting from THB 1,650.</p>
-
-    <small class="photo-credit">Photo: <a href="https://unsplash.com/photos/a-sandy-beach-with-a-body-of-water-in-the-background-f1bDArDLtEg" target="_blank" rel="noopener noreferrer">Unsplash</a></small>
-
+   <article class="area-slide" aria-hidden="true">
+    <img src="https://images.unsplash.com/photo-1639573224055-5615aa9f3e13?auto=format&amp;fit=crop&amp;w=2200&amp;q=85" alt="Beach and coastline in Rayong, Thailand" loading="lazy" decoding="async">
+    <div class="area-caption"><span class="area-kicker">Thailand · Service Areas</span><h3>Rayong</h3><a class="area-credit" href="https://unsplash.com/photos/a-sandy-beach-with-a-body-of-water-in-the-background-f1bDArDLtEg" target="_blank" rel="noopener noreferrer">Photo: niti Khiensuk / Unsplash</a></div>
    </article>
 
-
-
-   <article class="card coverage-card">
-
-    <img src="https://images.unsplash.com/photo-1768392811173-457d19a57e1f?auto=format&amp;fit=crop&amp;fm=jpg&amp;q=80&amp;w=1200" alt="Kanchanaburi railway bridge and private transfer service" loading="lazy" decoding="async">
-
-    <h3>Kanchanaburi</h3>
-
-    <p>Bangkok to Kanchanaburi — starting from THB 1,800.</p>
-
-    <small class="photo-credit">Photo: <a href="https://unsplash.com/photos/a-wide-river-flows-past-a-lush-green-mountainside-village-jNnQR7FB3P0" target="_blank" rel="noopener noreferrer">Unsplash</a></small>
-
+   <article class="area-slide" aria-hidden="true">
+    <img src="https://images.unsplash.com/photo-1768392811173-457d19a57e1f?auto=format&amp;fit=crop&amp;w=2200&amp;q=85" alt="Wooden railway bridge over the Kwai Yai River in Kanchanaburi" loading="lazy" decoding="async">
+    <div class="area-caption"><span class="area-kicker">Thailand · Service Areas</span><h3>Kanchanaburi</h3><a class="area-credit" href="https://unsplash.com/photos/a-wide-river-flows-past-a-lush-green-mountainside-village-jNnQR7FB3P0" target="_blank" rel="noopener noreferrer">Photo: Martijn Vonk / Unsplash</a></div>
    </article>
 
-
-
-   <article class="card coverage-card">
-
-    <img src="https://apis.airportthai.co.th/microsite/images/post/thumbnail/post_90_20210701112024.jpg" alt="Suvarnabhumi Airport BKK private airport transfer" loading="lazy" decoding="async">
-
-    <h3>Suvarnabhumi Airport (BKK)</h3>
-
-    <p>Airport transfers to hotels and destinations with a pre-arranged pick-up time.</p>
-
-    <small class="photo-credit">Photo: <a href="https://suvarnabhumi.airportthai.co.th/" target="_blank" rel="noopener noreferrer">Suvarnabhumi Airport (AOT)</a></small>
-
+   <article class="area-slide" aria-hidden="true">
+    <img src="https://images.unsplash.com/photo-1794792479801-155ce07a41a7?auto=format&amp;fit=crop&amp;w=2200&amp;q=85" alt="Suvarnabhumi Airport terminal in Bangkok" loading="lazy" decoding="async">
+    <div class="area-caption"><span class="area-kicker">Thailand · Airport Transfer</span><h3>Suvarnabhumi Airport (BKK)</h3><a class="area-credit" href="https://unsplash.com/photos/suvarnabhumi-airport-terminal-in-bangkok-09YzrxiYwcI" target="_blank" rel="noopener noreferrer">Photo: Far Chinberdiev / Unsplash</a></div>
    </article>
 
-
-
-   <article class="card coverage-card">
-
-    <img src="https://www.infoquest.co.th/dxt-content/uploads/2025/04/F557C817075CBF5660FEA5CEE8620B44.jpg" alt="Don Mueang Airport DMK private airport transfer" loading="lazy" decoding="async">
-
-    <h3>Don Mueang Airport (DMK)</h3>
-
-    <p>Airport transfers to hotels and destinations with a pre-arranged pick-up time.</p>
-
-    <small class="photo-credit">Photo: <a href="https://www.infoquest.co.th/2025/485783" target="_blank" rel="noopener noreferrer">InfoQuest</a></small>
-
+   <article class="area-slide" aria-hidden="true">
+    <img src="https://images.unsplash.com/photo-1708794758057-92551c804368?auto=format&amp;fit=crop&amp;w=2200&amp;q=85" alt="Aircraft at Don Mueang International Airport in Bangkok" loading="lazy" decoding="async">
+    <div class="area-caption"><span class="area-kicker">Thailand · Airport Transfer</span><h3>Don Mueang Airport (DMK)</h3><a class="area-credit" href="https://unsplash.com/photos/a-pink-and-purple-airplane-is-on-the-runway-uRjuDlW-duA" target="_blank" rel="noopener noreferrer">Photo: Nopparuj Lamaikul / Unsplash</a></div>
    </article>
 
+   <div class="area-dots" role="group" aria-label="Choose a destination slide">
+    <button class="area-dot" type="button" aria-label="Show Bangkok" aria-current="true" data-slide="0"></button>
+    <button class="area-dot" type="button" aria-label="Show Pattaya" aria-current="false" data-slide="1"></button>
+    <button class="area-dot" type="button" aria-label="Show Hua Hin" aria-current="false" data-slide="2"></button>
+    <button class="area-dot" type="button" aria-label="Show Khao Yai" aria-current="false" data-slide="3"></button>
+    <button class="area-dot" type="button" aria-label="Show Ayutthaya" aria-current="false" data-slide="4"></button>
+    <button class="area-dot" type="button" aria-label="Show Rayong" aria-current="false" data-slide="5"></button>
+    <button class="area-dot" type="button" aria-label="Show Kanchanaburi" aria-current="false" data-slide="6"></button>
+    <button class="area-dot" type="button" aria-label="Show Suvarnabhumi Airport" aria-current="false" data-slide="7"></button>
+    <button class="area-dot" type="button" aria-label="Show Don Mueang Airport" aria-current="false" data-slide="8"></button>
+   </div>
+   <span class="area-counter" aria-live="polite">01 / 09</span>
+   <div class="area-controls">
+    <button class="area-arrow" type="button" data-direction="prev" aria-label="Previous destination">‹</button>
+    <button class="area-arrow" type="button" data-direction="next" aria-label="Next destination">›</button>
+   </div>
   </div>
 
-
-
-  <p class="service-note">Travelling to another province or destination? Contact our team to check the route, vehicle availability and price before booking.</p>
+  <p class="service-note">Travelling to another province or destination? Contact our team to check the route and vehicle availability.</p>
 
  </div>
 
@@ -1670,7 +1708,7 @@ service and booking details.
 
    <article class="card">
 
-    <img src="https://raw.githubusercontent.com/LetsTravel789/lets-travel/main/1797109226671.png" alt="Toyota Vios private sedan rental with driver in Thailand" loading="lazy">
+    <img src="https://raw.githubusercontent.com/LetsTravel789/lets-travel/main/1797109226671.png" alt="Toyota Vios private sedan with driver in Thailand" loading="lazy">
 
     <h3>Toyota Vios</h3>
 
@@ -1694,7 +1732,7 @@ service and booking details.
 
    <article class="card">
 
-    <img src="https://raw.githubusercontent.com/letsTravel789/lets-travel/main/1796494688142.png" alt="r Toyota Fortuner private SUV rental with driver in Thailand" loading="lazy">
+    <img src="https://raw.githubusercontent.com/letsTravel789/lets-travel/main/1796494688142.png" alt="r Toyota Fortuner private SUV  with driver in Thailand" loading="lazy">
 
     <h3>Toyota Fortuner</h3>
 
@@ -1706,7 +1744,7 @@ service and booking details.
 
    <article class="card">
 
-    <img src="https://raw.githubusercontent.com/letsTravel789/lets-travel/main/1797109465720.png" alt=" Toyota Alphard luxury VIP van rental with driver in Thailand" loading="lazy">
+    <img src="https://raw.githubusercontent.com/letsTravel789/lets-travel/main/1797109465720.png" alt=" Toyota Alphard luxury VIP van  with driver in Thailand" loading="lazy">
 
     <h3>Toyota Alphard</h3>
 
@@ -1718,7 +1756,7 @@ service and booking details.
 
    <article class="card">
 
-    <img src="https://raw.githubusercontent.com/letsTravel789/lets-travel/main/1797107608958.png" alt=" Toyota Commuter passenger van rental with driver in Thailand" loading="lazy">
+    <img src="https://raw.githubusercontent.com/letsTravel789/lets-travel/main/1797107608958.png" alt=" Toyota Commuter passenger van  with driver in Thailand" loading="lazy">
 
     <h3>Toyota Commuter</h3>
 
@@ -2004,6 +2042,51 @@ service and booking details.
   #ltt-vehicle-pricing .vp-promo h3 { font-size: 19px; }
 }
 
+
+/* FULL-WIDTH SERVICE AREAS SLIDESHOW */
+#service-areas .section-inner{max-width:1280px}
+#service-areas .area-slideshow{
+  position:relative;width:calc(100% + 44px);margin:0 0 0 -22px;
+  height:clamp(420px,66vw,690px);min-height:420px;overflow:hidden;
+  background:#031b14;border-top:1px solid #c9a45c66;border-bottom:1px solid #c9a45c66;
+  box-shadow:0 18px 55px #0005;isolation:isolate
+}
+#service-areas .area-slide{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .85s ease,visibility .85s ease}
+#service-areas .area-slide.is-active{opacity:1;visibility:visible;z-index:1}
+#service-areas .area-slide img{display:block;width:100%;height:100%;object-fit:cover;object-position:center;margin:0;border:0;border-radius:0;transform:scale(1.025);transition:transform 6s ease}
+#service-areas .area-slide.is-active img{transform:scale(1.0)}
+#service-areas .area-slide::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(2,20,15,.64),rgba(2,20,15,.12) 58%,rgba(2,20,15,.16)),linear-gradient(0deg,rgba(2,20,15,.66),transparent 48%);pointer-events:none}
+#service-areas .area-caption{position:absolute;z-index:2;left:clamp(24px,7vw,92px);bottom:clamp(68px,10vw,105px);max-width:80%;text-align:left}
+#service-areas .area-kicker{display:block;color:#ead7a7;font:700 11px Manrope,sans-serif;letter-spacing:3px;text-transform:uppercase;margin-bottom:12px;text-shadow:0 2px 12px #0008}
+#service-areas .area-caption h3{color:#fff;font-size:clamp(32px,6vw,64px);font-weight:650;line-height:1.12;letter-spacing:.2px;text-shadow:0 4px 24px #0009;margin:0}
+#service-areas .area-credit{display:inline-block;margin-top:13px;color:#f5f4ed;font-size:10px;text-decoration:underline;text-underline-offset:3px;opacity:.86}
+#service-areas .area-controls{position:absolute;z-index:3;right:clamp(18px,5vw,64px);bottom:34px;display:flex;align-items:center;gap:12px}
+#service-areas .area-arrow{width:42px;height:42px;border:1px solid #ead7a7aa;border-radius:50%;background:#052b22b8;color:#fff;font-size:23px;line-height:1;cursor:pointer;backdrop-filter:blur(8px);transition:background .2s,transform .2s}
+#service-areas .area-arrow:hover{background:#0d7555;transform:scale(1.06)}
+#service-areas .area-dots{position:absolute;z-index:3;left:clamp(24px,7vw,92px);bottom:39px;display:flex;align-items:center;gap:9px}
+#service-areas .area-dot{width:8px;height:8px;padding:0;border:0;border-radius:50%;background:#ffffff80;cursor:pointer;transition:width .25s,background .25s}
+#service-areas .area-dot[aria-current="true"]{width:25px;border-radius:8px;background:#ead7a7}
+#service-areas .area-counter{position:absolute;z-index:3;right:clamp(118px,14vw,160px);bottom:44px;color:#fff;font:600 11px Manrope,sans-serif;letter-spacing:1px;text-shadow:0 2px 8px #000}
+#service-areas .service-note{margin-top:22px}
+@media(max-width:700px){
+  #service-areas{padding-left:16px;padding-right:16px}
+  #service-areas .area-slideshow{width:calc(100% + 32px);margin-left:-16px;height:68vh;min-height:440px;max-height:620px}
+  #service-areas .area-slide img{object-position:center}
+  #service-areas .area-slide::after{background:linear-gradient(0deg,rgba(2,20,15,.75),rgba(2,20,15,.05) 78%)}
+  #service-areas .area-caption{left:22px;bottom:105px;max-width:88%}
+  #service-areas .area-caption h3{font-size:clamp(31px,9vw,45px)}
+  #service-areas .area-kicker{font-size:9px;letter-spacing:2.3px}
+  #service-areas .area-dots{left:22px;bottom:43px;gap:7px}
+  #service-areas .area-dot{width:7px;height:7px}
+  #service-areas .area-dot[aria-current="true"]{width:20px}
+  #service-areas .area-controls{right:18px;bottom:27px;gap:8px}
+  #service-areas .area-arrow{width:38px;height:38px}
+  #service-areas .area-counter{right:112px;bottom:39px;font-size:10px}
+}
+@media(prefers-reduced-motion:reduce){
+  #service-areas .area-slide,#service-areas .area-slide img,#service-areas .area-arrow,#service-areas .area-dot{transition:none!important}
+}
+
 </style>
 
 <section id="ltt-vehicle-pricing" aria-labelledby="vp-title">
@@ -2171,7 +2254,7 @@ service and booking details.
     <p><strong>Toyota Vios – Private Sedan (4 Seats): 2,200</strong></p>
     <p><strong>Toyota Camry – Premium Sedan (4 Seats): 2,700</strong></p>
     <p><strong>Toyota Fortuner – Premium SUV (4–5 Seats):  2,700</strong></p>
-    <p><strong>Toyota Alphard – Luxury VIP Van (7 Seats): 8,500</strong></p>
+    <p><strong>Toyota Alphard – Luxury VIP Van (5 Seats): 8,500</strong></p>
     <p><strong>Toyota Commuter – Passenger Van (11 Seats): 3,500</strong></p>
   </div>
 
@@ -3072,7 +3155,7 @@ const carCapacity={
 
  "Toyota Fortuner - 4-5 Seats":5,
 
- "Toyota Alphard - Luxury 7 Seats":7,
+ "Toyota Alphard - Luxury 5 Seats":5,
 
  "Toyota Commuter - 11 Seats":11
 
@@ -3236,6 +3319,54 @@ if(bookingForm){
 
 }
 
+</script>
+
+
+<script>
+/* SERVICE AREAS SLIDESHOW */
+(function(){
+ const slider=document.getElementById('serviceAreaSlideshow');
+ if(!slider)return;
+ const slides=Array.from(slider.querySelectorAll('.area-slide'));
+ const dots=Array.from(slider.querySelectorAll('.area-dot'));
+ const counter=slider.querySelector('.area-counter');
+ const prev=slider.querySelector('[data-direction="prev"]');
+ const next=slider.querySelector('[data-direction="next"]');
+ if(!slides.length)return;
+ let current=0;
+ let timer=null;
+ const reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ function show(index){
+  current=(index+slides.length)%slides.length;
+  slides.forEach((slide,i)=>{
+   const active=i===current;
+   slide.classList.toggle('is-active',active);
+   slide.setAttribute('aria-hidden',active?'false':'true');
+   const image=slide.querySelector('img');
+   if(active&&image&&image.loading==='lazy')image.loading='eager';
+  });
+  dots.forEach((dot,i)=>dot.setAttribute('aria-current',i===current?'true':'false'));
+  if(counter)counter.textContent=String(current+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0');
+ }
+ function stop(){if(timer){clearInterval(timer);timer=null;}}
+ function start(){stop();if(!reduced&&!document.hidden)timer=setInterval(()=>show(current+1),5500);}
+ prev&&prev.addEventListener('click',()=>{show(current-1);start();});
+ next&&next.addEventListener('click',()=>{show(current+1);start();});
+ dots.forEach(dot=>dot.addEventListener('click',()=>{show(Number(dot.dataset.slide)||0);start();}));
+ slider.addEventListener('mouseenter',stop);
+ slider.addEventListener('mouseleave',start);
+ slider.addEventListener('focusin',stop);
+ slider.addEventListener('focusout',start);
+ document.addEventListener('visibilitychange',()=>document.hidden?stop():start());
+ let touchStartX=0;
+ slider.addEventListener('touchstart',e=>{touchStartX=e.changedTouches[0].clientX;},{passive:true});
+ slider.addEventListener('touchend',e=>{
+  const delta=e.changedTouches[0].clientX-touchStartX;
+  if(Math.abs(delta)>55){show(delta<0?current+1:current-1);start();}
+  touchStartX=0;
+  },{passive:true});
+ show(0);start();
+})();
 </script>
 
 </body>
