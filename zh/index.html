@@ -565,6 +565,207 @@ text-align:center;list-style:none
   ]
 }
 </script>
+
+<style>
+#ltt-vehicle-pricing {
+  --vp-green:#073b2e;
+  --vp-deep:#052b22;
+  --vp-emerald:#0d7555;
+  --vp-gold:#c9a45c;
+  --vp-light-gold:#ead7a7;
+  background:linear-gradient(160deg,var(--vp-deep),var(--vp-green));
+  color:#e9f5ef;
+  padding:65px 18px;
+}
+#ltt-vehicle-pricing * {box-sizing:border-box}
+#ltt-vehicle-pricing .vp-inner {max-width:1100px;margin:auto}
+#ltt-vehicle-pricing .vp-heading {text-align:center;margin-bottom:28px}
+#ltt-vehicle-pricing .vp-label {
+  color:var(--vp-gold);font-size:12px;font-weight:800;letter-spacing:2.5px;
+}
+#ltt-vehicle-pricing h2 {
+  color:var(--vp-light-gold);font-size:clamp(25px,4vw,36px);
+  line-height:1.3;margin:12px 0;
+}
+#ltt-vehicle-pricing .vp-intro {
+  max-width:800px;margin:auto;color:#d5e5dc;line-height:1.8;
+}
+#ltt-vehicle-pricing .vp-tabs {
+  display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:30px 0 20px;
+}
+#ltt-vehicle-pricing .vp-tab {
+  border:1px solid var(--vp-gold);background:transparent;color:var(--vp-light-gold);
+  border-radius:30px;padding:11px 17px;font-size:14px;font-weight:700;cursor:pointer;
+}
+#ltt-vehicle-pricing .vp-tab.active {background:var(--vp-gold);color:var(--vp-deep)}
+#ltt-vehicle-pricing .vp-vehicle-info {
+  text-align:center;color:var(--vp-light-gold);font-weight:700;margin:18px 0;
+}
+#ltt-vehicle-pricing .vp-table-wrap {
+  overflow-x:auto;background:#fff;color:#18372d;border-radius:14px;
+  -webkit-overflow-scrolling:touch;
+}
+#ltt-vehicle-pricing table {width:100%;min-width:570px;border-collapse:collapse}
+#ltt-vehicle-pricing caption {
+  text-align:left;padding:15px;background:#f5f1e8;color:var(--vp-green);font-weight:800;
+}
+#ltt-vehicle-pricing th {
+  background:var(--vp-emerald);color:#fff;padding:15px;text-align:left;
+}
+#ltt-vehicle-pricing td {
+  padding:14px 15px;border-bottom:1px solid #e8e8e8;line-height:1.6;
+}
+#ltt-vehicle-pricing tbody tr:last-child td {border-bottom:0}
+#ltt-vehicle-pricing .vp-price {color:#08734d;font-weight:800;white-space:nowrap}
+#ltt-vehicle-pricing .vp-daily {
+  margin-top:25px;padding:24px;border:1px solid var(--vp-gold);
+  border-radius:14px;text-align:center;
+}
+#ltt-vehicle-pricing .vp-daily h3 {color:var(--vp-light-gold);margin:0 0 10px}
+#ltt-vehicle-pricing .vp-daily p {line-height:1.8}
+#ltt-vehicle-pricing .vp-contact {
+  display:inline-block;margin-top:12px;padding:12px 24px;border-radius:30px;
+  background:linear-gradient(135deg,#27bd83,#08734d);color:#fff;
+  text-decoration:none;font-weight:800;
+}
+#ltt-vehicle-pricing .vp-note {text-align:center;color:#cbded4;font-size:13px;margin-top:18px}
+#ltt-vehicle-pricing .vp-seo {
+  max-width:900px;margin:42px auto 0;padding-top:28px;
+  border-top:1px solid rgba(201,164,92,.4);color:#d5e5dc;line-height:1.85;
+}
+#ltt-vehicle-pricing .vp-seo h3 {
+  color:var(--vp-light-gold);font-size:21px;margin:22px 0 8px;
+}
+#ltt-vehicle-pricing .vp-seo p {margin:8px 0 16px}
+#ltt-vehicle-pricing .vp-table-wrap td {
+  color:#18372d!important;opacity:1!important;visibility:visible!important;font-weight:600;
+}
+#ltt-vehicle-pricing .vp-table-wrap tbody tr {background:#fff!important}
+#ltt-vehicle-pricing .vp-table-wrap th {color:#fff!important;opacity:1!important}
+#ltt-vehicle-pricing .vp-table-wrap .vp-price {color:#08734d!important;font-weight:800!important}
+#ltt-vehicle-pricing [hidden] {display:none!important}
+#ltt-vehicle-pricing .vp-promo-seo {
+  max-width:850px;margin:24px auto 0;padding-top:20px;
+  border-top:1px solid rgba(201,164,92,.35);text-align:left;
+}
+#ltt-vehicle-pricing .vp-promo-seo h4 {
+  color:#ead7a7;font-size:18px;line-height:1.5;margin:0 0 10px;
+}
+#ltt-vehicle-pricing .vp-promo-seo p {
+  color:#d5e5dc;font-size:14px;line-height:1.85;margin:8px 0;
+}
+#ltt-vehicle-pricing .vp-promo {
+  margin-top:24px;padding:28px 20px;border:1px solid #c9a45c;
+  border-radius:16px;text-align:center;background:linear-gradient(135deg,#0d7555,#052b22);
+}
+#ltt-vehicle-pricing .vp-promo-label {
+  display:inline-block;color:#ead7a7;font-size:12px;font-weight:800;letter-spacing:2px;
+}
+#ltt-vehicle-pricing .vp-promo h3 {
+  color:#ead7a7;font-size:23px;line-height:1.4;margin:12px 0;
+}
+#ltt-vehicle-pricing .vp-promo>p {
+  color:#e9f5ef;line-height:1.8;max-width:760px;margin:0 auto;
+}
+#ltt-vehicle-pricing .vp-promo .vp-contact {margin-top:18px}
+@media(max-width:600px) {
+  #ltt-vehicle-pricing {padding:48px 12px}
+  #ltt-vehicle-pricing .vp-tab {padding:10px 13px;font-size:12px}
+  #ltt-vehicle-pricing .vp-daily {padding:20px 14px}
+  #ltt-vehicle-pricing .vp-promo {padding:24px 14px}
+  #ltt-vehicle-pricing .vp-promo h3 {font-size:19px}
+}
+
+/* FULL-WIDTH SERVICE AREA SLIDESHOW */
+#service-areas .section-inner{max-width:1280px}
+#service-areas .area-slideshow{
+  position:relative;width:calc(100% + 44px);margin:0 0 0 -22px;
+  height:clamp(420px,66vw,690px);min-height:420px;overflow:hidden;
+  background:#031b14;border-top:1px solid #c9a45c66;border-bottom:1px solid #c9a45c66;
+  box-shadow:0 18px 55px #0005;isolation:isolate
+}
+#service-areas .area-slide{
+  position:absolute;inset:0;opacity:0;visibility:hidden;
+  transition:opacity .85s ease,visibility .85s ease
+}
+#service-areas .area-slide.is-active{opacity:1;visibility:visible;z-index:1}
+#service-areas .area-slide img{
+  display:block;width:100%;height:100%;object-fit:cover;object-position:center;
+  margin:0;border:0;border-radius:0;transform:scale(1.025);transition:transform 6s ease
+}
+#service-areas .area-slide.is-active img{transform:scale(1)}
+#service-areas .area-slide::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(90deg,rgba(2,20,15,.64),rgba(2,20,15,.12) 58%,rgba(2,20,15,.16)),
+  linear-gradient(0deg,rgba(2,20,15,.66),transparent 48%);pointer-events:none
+}
+#service-areas .area-caption{
+  position:absolute;z-index:2;left:clamp(24px,7vw,92px);
+  bottom:clamp(68px,10vw,105px);max-width:80%;text-align:left
+}
+#service-areas .area-kicker{
+  display:block;color:#ead7a7;font:700 11px Manrope,sans-serif;
+  letter-spacing:3px;text-transform:uppercase;margin-bottom:12px;text-shadow:0 2px 12px #0008
+}
+#service-areas .area-caption h3{
+  color:#fff;font-size:clamp(32px,6vw,64px);font-weight:650;line-height:1.12;
+  letter-spacing:.2px;text-shadow:0 4px 24px #0009;margin:0
+}
+#service-areas .area-credit{
+  display:inline-block;margin-top:13px;color:#f5f4ed;font-size:10px;
+  text-decoration:underline;text-underline-offset:3px;opacity:.86
+}
+#service-areas .area-controls{
+  position:absolute;z-index:3;right:clamp(18px,5vw,64px);bottom:34px;
+  display:flex;align-items:center;gap:12px
+}
+#service-areas .area-arrow{
+  width:42px;height:42px;border:1px solid #ead7a7aa;border-radius:50%;
+  background:#052b22b8;color:#fff;font-size:23px;line-height:1;
+  cursor:pointer;backdrop-filter:blur(8px);transition:background .2s,transform .2s
+}
+#service-areas .area-arrow:hover{background:#0d7555;transform:scale(1.06)}
+#service-areas .area-dots{
+  position:absolute;z-index:3;left:clamp(24px,7vw,92px);bottom:39px;
+  display:flex;align-items:center;gap:9px
+}
+#service-areas .area-dot{
+  width:8px;height:8px;padding:0;border:0;border-radius:50%;
+  background:#ffffff80;cursor:pointer;transition:width .25s,background .25s
+}
+#service-areas .area-dot[aria-current="true"]{
+  width:25px;border-radius:8px;background:#ead7a7
+}
+#service-areas .area-counter{
+  position:absolute;z-index:3;right:clamp(118px,14vw,160px);bottom:44px;
+  color:#fff;font:600 11px Manrope,sans-serif;letter-spacing:1px;text-shadow:0 2px 8px #000
+}
+#service-areas .service-note{margin-top:22px}
+@media(max-width:700px){
+  #service-areas{padding-left:16px;padding-right:16px}
+  #service-areas .area-slideshow{
+    width:calc(100% + 32px);margin-left:-16px;height:68vh;
+    min-height:440px;max-height:620px
+  }
+  #service-areas .area-slide img{object-position:center}
+  #service-areas .area-slide::after{
+    background:linear-gradient(0deg,rgba(2,20,15,.75),rgba(2,20,15,.05) 78%)
+  }
+  #service-areas .area-caption{left:22px;bottom:105px;max-width:88%}
+  #service-areas .area-caption h3{font-size:clamp(31px,9vw,45px)}
+  #service-areas .area-kicker{font-size:9px;letter-spacing:2.3px}
+  #service-areas .area-dots{left:22px;bottom:43px;gap:7px}
+  #service-areas .area-dot{width:7px;height:7px}
+  #service-areas .area-dot[aria-current="true"]{width:20px}
+  #service-areas .area-controls{right:18px;bottom:27px;gap:8px}
+  #service-areas .area-arrow{width:38px;height:38px}
+  #service-areas .area-counter{right:112px;bottom:39px;font-size:10px}
+}
+@media(prefers-reduced-motion:reduce){
+  #service-areas .area-slide,#service-areas .area-slide img,
+  #service-areas .area-arrow,#service-areas .area-dot{transition:none!important}
+}
+</style>
 </head>
 
 <body>
@@ -609,18 +810,18 @@ text-align:center;list-style:none
       并提供素万那普机场和廊曼机场接送
       热门路线包括芭提雅、华欣、考艾和大城
       以及泰国各地目的地
-      欢迎直接联系我们查询价格及车辆 disponibilidad
+      欢迎直接联系我们查询价格及车辆可用情况
     </p>
 
     <div class="hero-highlights">
       <span>✓ 专业司机</span>
       <span>✓ 预订确认前告知价格</span>
-      <span>✓ 可直接查询车辆 可用情况</span>
+      <span>✓ 可直接查询车辆是否有空</span>
     </div>
 
     <div class="hero-actions">
       <a class="hero-primary" href="#booking">在线预订车辆 <span aria-hidden="true">→</span></a>
-      <a class="hero-secondary" href="https://wa.me/66864461296?text=Hello%2C%20I%20would%20like%20to%20ask%20about%20your%20prices%20and%20vehicle%20可用情况." target="_blank" rel="noopener noreferrer">咨询价格及车辆 可用情况</a>
+      <a class="hero-secondary" href="https://wa.me/66864461296?text=Hello%2C%20I%20would%20like%20to%20ask%20about%20your%20prices%20and%20vehicle%20可用情况." target="_blank" rel="noopener noreferrer">咨询价格及车辆可用情况</a>
     </div>
     <div class="hero-line"></div>
   </div>
@@ -650,7 +851,7 @@ text-align:center;list-style:none
       <p>
         提供多种车型，包括普通轿车、高级轿车
         SUV、VIP 面包车及多人座面包车
-        欢迎联系 Let's Travel Thailand 查询车辆 可用情况
+        欢迎联系 Let's Travel Thailand 查询车辆可用情况
         了解行程详情，并在确认预订前获取报价
       </p>
     </div>
@@ -672,7 +873,7 @@ text-align:center;list-style:none
       <div class="section-line"></div>
       <p class="section-description">
         选择机场接送或私人包车带司机服务
-        或私人旅游。请联系我们查询车辆 可用情况
+        或私人旅游。请联系我们查询车辆可用情况
         并在预订前确认价格
       </p>
     </div>
@@ -754,7 +955,9 @@ text-align:center;list-style:none
         </details>
 
         <div class="route-page-links">
-          <a href="/lets-travel/suvarnabhumi-airport/zh/">素万那普机场 (BKK)</a>
+          <a href="https://letstravel789.github.io/lets-travel/airport-transfer/zh/">
+  素万那普机场 (BKK)
+</a>
           <a href="/lets-travel/don-mueang-airport-transfer/zh/">廊曼机场 (DMK)</a>
         </div>
 
@@ -835,7 +1038,7 @@ text-align:center;list-style:none
 
           <p class="route-price-caption">
             单程起价，请联系我们确认最终价格
-            并在预订前查询车辆 可用情况
+            并在预订前查询车辆可用情况
           </p>
         </div>
       </article>
@@ -859,20 +1062,34 @@ text-align:center;list-style:none
       以及预订详情
     </p>
 
-    <div class="service-directory-grid">
+<div class="service-directory-grid">
 
-      <article class="service-directory-card">
-        <strong>素万那普机场接送</strong>
-        <span>
-          提供从素万那普机场前往曼谷、芭提雅
-          华欣、考艾及周边目的地的接送服务
-        </span>
-        <a href="/lets-travel/suvarnabhumi-airport/zh/">查看素万那普机场服务 →</a>
-        <div class="route-page-links">
-          <a href="/lets-travel/suvarnabhumi-airport/">ไทย</a>
-          <a href="/lets-travel/suvarnabhumi-airport/zh/">中文</a>
-        </div>
-      </article>
+  <article class="service-directory-card">
+    <strong>泰国机场接送服务｜素万那普机场 BKK</strong>
+
+    <span>
+      Let's Travel Thailand 提供泰国私人机场接送服务，
+      从素万那普机场（BKK）和廊曼机场（DMK）
+      前往曼谷、芭提雅、华欣、考艾及泰国各地。
+      专业司机，舒适私人包车，方便安全，支持提前预订。
+    </span>
+
+    <a href="https://letstravel789.github.io/lets-travel/suvarnabhumi-airport/zh/"
+       title="泰国机场接送服务｜素万那普机场与廊曼机场私人接送">
+       查看泰国机场接送服务 →
+    </a>
+
+    <div class="route-page-links">
+      <a href="https://letstravel789.github.io/lets-travel/airport-transfer/">
+        ไทย
+      </a>
+
+      <a href="https://letstravel789.github.io/lets-travel/suvarnabhumi-airport/zh/"
+         lang="zh-CN">
+        中文
+      </a>
+    </div>
+  </article>
 
       <article class="service-directory-card">
         <strong>廊曼机场接送</strong>
@@ -957,7 +1174,7 @@ text-align:center;list-style:none
 
       <article class="card process-card">
         <div class="process-number">2</div>
-        <h3>查询车辆 可用情况</h3>
+        <h3>查询车辆可用情况</h3>
         <p>
           团队将核实车辆、路线及行程详情
           并提供报价供您确认
@@ -1171,207 +1388,7 @@ text-align:center;list-style:none
   </div>
 </section>
 
-<!-- VEHICLE PRICING STYLES -->
-<style>
-#ltt-vehicle-pricing {
-  --vp-green:#073b2e;
-  --vp-deep:#052b22;
-  --vp-emerald:#0d7555;
-  --vp-gold:#c9a45c;
-  --vp-light-gold:#ead7a7;
-  background:linear-gradient(160deg,var(--vp-deep),var(--vp-green));
-  color:#e9f5ef;
-  padding:65px 18px;
-}
-#ltt-vehicle-pricing * {box-sizing:border-box}
-#ltt-vehicle-pricing .vp-inner {max-width:1100px;margin:auto}
-#ltt-vehicle-pricing .vp-heading {text-align:center;margin-bottom:28px}
-#ltt-vehicle-pricing .vp-label {
-  color:var(--vp-gold);font-size:12px;font-weight:800;letter-spacing:2.5px;
-}
-#ltt-vehicle-pricing h2 {
-  color:var(--vp-light-gold);font-size:clamp(25px,4vw,36px);
-  line-height:1.3;margin:12px 0;
-}
-#ltt-vehicle-pricing .vp-intro {
-  max-width:800px;margin:auto;color:#d5e5dc;line-height:1.8;
-}
-#ltt-vehicle-pricing .vp-tabs {
-  display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:30px 0 20px;
-}
-#ltt-vehicle-pricing .vp-tab {
-  border:1px solid var(--vp-gold);background:transparent;color:var(--vp-light-gold);
-  border-radius:30px;padding:11px 17px;font-size:14px;font-weight:700;cursor:pointer;
-}
-#ltt-vehicle-pricing .vp-tab.active {background:var(--vp-gold);color:var(--vp-deep)}
-#ltt-vehicle-pricing .vp-vehicle-info {
-  text-align:center;color:var(--vp-light-gold);font-weight:700;margin:18px 0;
-}
-#ltt-vehicle-pricing .vp-table-wrap {
-  overflow-x:auto;background:#fff;color:#18372d;border-radius:14px;
-  -webkit-overflow-scrolling:touch;
-}
-#ltt-vehicle-pricing table {width:100%;min-width:570px;border-collapse:collapse}
-#ltt-vehicle-pricing caption {
-  text-align:left;padding:15px;background:#f5f1e8;color:var(--vp-green);font-weight:800;
-}
-#ltt-vehicle-pricing th {
-  background:var(--vp-emerald);color:#fff;padding:15px;text-align:left;
-}
-#ltt-vehicle-pricing td {
-  padding:14px 15px;border-bottom:1px solid #e8e8e8;line-height:1.6;
-}
-#ltt-vehicle-pricing tbody tr:last-child td {border-bottom:0}
-#ltt-vehicle-pricing .vp-price {color:#08734d;font-weight:800;white-space:nowrap}
-#ltt-vehicle-pricing .vp-daily {
-  margin-top:25px;padding:24px;border:1px solid var(--vp-gold);
-  border-radius:14px;text-align:center;
-}
-#ltt-vehicle-pricing .vp-daily h3 {color:var(--vp-light-gold);margin:0 0 10px}
-#ltt-vehicle-pricing .vp-daily p {line-height:1.8}
-#ltt-vehicle-pricing .vp-contact {
-  display:inline-block;margin-top:12px;padding:12px 24px;border-radius:30px;
-  background:linear-gradient(135deg,#27bd83,#08734d);color:#fff;
-  text-decoration:none;font-weight:800;
-}
-#ltt-vehicle-pricing .vp-note {text-align:center;color:#cbded4;font-size:13px;margin-top:18px}
-#ltt-vehicle-pricing .vp-seo {
-  max-width:900px;margin:42px auto 0;padding-top:28px;
-  border-top:1px solid rgba(201,164,92,.4);color:#d5e5dc;line-height:1.85;
-}
-#ltt-vehicle-pricing .vp-seo h3 {
-  color:var(--vp-light-gold);font-size:21px;margin:22px 0 8px;
-}
-#ltt-vehicle-pricing .vp-seo p {margin:8px 0 16px}
-#ltt-vehicle-pricing .vp-table-wrap td {
-  color:#18372d!important;opacity:1!important;visibility:visible!important;font-weight:600;
-}
-#ltt-vehicle-pricing .vp-table-wrap tbody tr {background:#fff!important}
-#ltt-vehicle-pricing .vp-table-wrap th {color:#fff!important;opacity:1!important}
-#ltt-vehicle-pricing .vp-table-wrap .vp-price {color:#08734d!important;font-weight:800!important}
-#ltt-vehicle-pricing [hidden] {display:none!important}
-#ltt-vehicle-pricing .vp-promo-seo {
-  max-width:850px;margin:24px auto 0;padding-top:20px;
-  border-top:1px solid rgba(201,164,92,.35);text-align:left;
-}
-#ltt-vehicle-pricing .vp-promo-seo h4 {
-  color:#ead7a7;font-size:18px;line-height:1.5;margin:0 0 10px;
-}
-#ltt-vehicle-pricing .vp-promo-seo p {
-  color:#d5e5dc;font-size:14px;line-height:1.85;margin:8px 0;
-}
-#ltt-vehicle-pricing .vp-promo {
-  margin-top:24px;padding:28px 20px;border:1px solid #c9a45c;
-  border-radius:16px;text-align:center;background:linear-gradient(135deg,#0d7555,#052b22);
-}
-#ltt-vehicle-pricing .vp-promo-label {
-  display:inline-block;color:#ead7a7;font-size:12px;font-weight:800;letter-spacing:2px;
-}
-#ltt-vehicle-pricing .vp-promo h3 {
-  color:#ead7a7;font-size:23px;line-height:1.4;margin:12px 0;
-}
-#ltt-vehicle-pricing .vp-promo>p {
-  color:#e9f5ef;line-height:1.8;max-width:760px;margin:0 auto;
-}
-#ltt-vehicle-pricing .vp-promo .vp-contact {margin-top:18px}
-@media(max-width:600px) {
-  #ltt-vehicle-pricing {padding:48px 12px}
-  #ltt-vehicle-pricing .vp-tab {padding:10px 13px;font-size:12px}
-  #ltt-vehicle-pricing .vp-daily {padding:20px 14px}
-  #ltt-vehicle-pricing .vp-promo {padding:24px 14px}
-  #ltt-vehicle-pricing .vp-promo h3 {font-size:19px}
-}
-
-/* FULL-WIDTH SERVICE AREA SLIDESHOW */
-#service-areas .section-inner{max-width:1280px}
-#service-areas .area-slideshow{
-  position:relative;width:calc(100% + 44px);margin:0 0 0 -22px;
-  height:clamp(420px,66vw,690px);min-height:420px;overflow:hidden;
-  background:#031b14;border-top:1px solid #c9a45c66;border-bottom:1px solid #c9a45c66;
-  box-shadow:0 18px 55px #0005;isolation:isolate
-}
-#service-areas .area-slide{
-  position:absolute;inset:0;opacity:0;visibility:hidden;
-  transition:opacity .85s ease,visibility .85s ease
-}
-#service-areas .area-slide.is-active{opacity:1;visibility:visible;z-index:1}
-#service-areas .area-slide img{
-  display:block;width:100%;height:100%;object-fit:cover;object-position:center;
-  margin:0;border:0;border-radius:0;transform:scale(1.025);transition:transform 6s ease
-}
-#service-areas .area-slide.is-active img{transform:scale(1)}
-#service-areas .area-slide::after{
-  content:"";position:absolute;inset:0;
-  background:linear-gradient(90deg,rgba(2,20,15,.64),rgba(2,20,15,.12) 58%,rgba(2,20,15,.16)),
-  linear-gradient(0deg,rgba(2,20,15,.66),transparent 48%);pointer-events:none
-}
-#service-areas .area-caption{
-  position:absolute;z-index:2;left:clamp(24px,7vw,92px);
-  bottom:clamp(68px,10vw,105px);max-width:80%;text-align:left
-}
-#service-areas .area-kicker{
-  display:block;color:#ead7a7;font:700 11px Manrope,sans-serif;
-  letter-spacing:3px;text-transform:uppercase;margin-bottom:12px;text-shadow:0 2px 12px #0008
-}
-#service-areas .area-caption h3{
-  color:#fff;font-size:clamp(32px,6vw,64px);font-weight:650;line-height:1.12;
-  letter-spacing:.2px;text-shadow:0 4px 24px #0009;margin:0
-}
-#service-areas .area-credit{
-  display:inline-block;margin-top:13px;color:#f5f4ed;font-size:10px;
-  text-decoration:underline;text-underline-offset:3px;opacity:.86
-}
-#service-areas .area-controls{
-  position:absolute;z-index:3;right:clamp(18px,5vw,64px);bottom:34px;
-  display:flex;align-items:center;gap:12px
-}
-#service-areas .area-arrow{
-  width:42px;height:42px;border:1px solid #ead7a7aa;border-radius:50%;
-  background:#052b22b8;color:#fff;font-size:23px;line-height:1;
-  cursor:pointer;backdrop-filter:blur(8px);transition:background .2s,transform .2s
-}
-#service-areas .area-arrow:hover{background:#0d7555;transform:scale(1.06)}
-#service-areas .area-dots{
-  position:absolute;z-index:3;left:clamp(24px,7vw,92px);bottom:39px;
-  display:flex;align-items:center;gap:9px
-}
-#service-areas .area-dot{
-  width:8px;height:8px;padding:0;border:0;border-radius:50%;
-  background:#ffffff80;cursor:pointer;transition:width .25s,background .25s
-}
-#service-areas .area-dot[aria-current="true"]{
-  width:25px;border-radius:8px;background:#ead7a7
-}
-#service-areas .area-counter{
-  position:absolute;z-index:3;right:clamp(118px,14vw,160px);bottom:44px;
-  color:#fff;font:600 11px Manrope,sans-serif;letter-spacing:1px;text-shadow:0 2px 8px #000
-}
-#service-areas .service-note{margin-top:22px}
-@media(max-width:700px){
-  #service-areas{padding-left:16px;padding-right:16px}
-  #service-areas .area-slideshow{
-    width:calc(100% + 32px);margin-left:-16px;height:68vh;
-    min-height:440px;max-height:620px
-  }
-  #service-areas .area-slide img{object-position:center}
-  #service-areas .area-slide::after{
-    background:linear-gradient(0deg,rgba(2,20,15,.75),rgba(2,20,15,.05) 78%)
-  }
-  #service-areas .area-caption{left:22px;bottom:105px;max-width:88%}
-  #service-areas .area-caption h3{font-size:clamp(31px,9vw,45px)}
-  #service-areas .area-kicker{font-size:9px;letter-spacing:2.3px}
-  #service-areas .area-dots{left:22px;bottom:43px;gap:7px}
-  #service-areas .area-dot{width:7px;height:7px}
-  #service-areas .area-dot[aria-current="true"]{width:20px}
-  #service-areas .area-controls{right:18px;bottom:27px;gap:8px}
-  #service-areas .area-arrow{width:38px;height:38px}
-  #service-areas .area-counter{right:112px;bottom:39px;font-size:10px}
-}
-@media(prefers-reduced-motion:reduce){
-  #service-areas .area-slide,#service-areas .area-slide img,
-  #service-areas .area-arrow,#service-areas .area-dot{transition:none!important}
-}
-</style>
+<!-- VEHICLE PRICING STYLES MOVED TO HEAD -->
 
 <section id="ltt-vehicle-pricing" aria-labelledby="vp-title">
   <div class="vp-inner">
@@ -2015,7 +2032,7 @@ const languageUrls = {
 };
 
 if (langSelect) {
-  langSelect.value = 'th';
+  langSelect.value = document.documentElement.dataset.lang || 'cn';
 
   langSelect.addEventListener('change', function () {
     const next = languageUrls[this.value];
